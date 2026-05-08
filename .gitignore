@@ -1,0 +1,13 @@
+node_modules/
+.env
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+*.log
+.DS_Store
+coverage/
+dist/
+build/
+.nyc_output/
+mochawesome-report/
+cypress/fixtures/credentials.json

@@ -1,0 +1,14 @@
+{
+  "campaignRoute": "/dashboard/campanha",
+  "campaignSection": "Campanha",
+  "campaignItems": [
+    {
+      "label": "Bancos de dados",
+      "path": "/dashboard/campanha/bancos-de-dados"
+    },
+    {
+      "label": "Colmeia Forms",
+      "path": "/dashboard/campanha/colmeia-forms"
+    }
+  ]
+}

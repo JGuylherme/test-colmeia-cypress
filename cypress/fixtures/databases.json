@@ -1,0 +1,6 @@
+{
+  "testDatabaseName": "teste",
+  "expectedDateFormat": "2026-05-08",
+  "toDeleteName": "toDelete",
+  "toArchiveName": "toArchive"
+}
